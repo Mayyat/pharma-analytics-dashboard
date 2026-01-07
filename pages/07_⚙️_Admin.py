@@ -211,11 +211,14 @@ with tab3:
     st.dataframe(status_df, use_container_width=True, hide_index=True)
     
     # Database file info
-    db_path = db.db_path
-    if os.path.exists(db_path):
-        size_mb = os.path.getsize(db_path) / (1024 * 1024)
-        st.markdown(f"**Database file:** `{db_path}`")
-        st.markdown(f"**Size:** {size_mb:.2f} MB")
+    # Database info
+    st.markdown("---")
+    if getattr(db, 'is_connected', False):
+         # Mask URL for security
+        masked_url = db.base_url.split('.')[0] + "..." if hasattr(db, 'base_url') else "Supabase"
+        st.success(f"✅ Connected to Cloud Database ({masked_url})")
+    else:
+        st.error("❌ Cloud Connection Failed")
 
 # =============================================================================
 # TAB 4: BACKUP/RESTORE
