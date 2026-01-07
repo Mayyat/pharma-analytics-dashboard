@@ -1,0 +1,57 @@
+product_name,us_brand_name,company,product_type,therapy_area,indication,fy2022_sales_usd_m,fy2023_sales_usd_m,fy2024_sales_usd_m,pct_of_company_revenue,patent_expiry_year,biosimilar_generic_risk,key_competitors,data_confidence
+Entresto,Entresto,Novartis,Small Molecule,Cardiovascular,Heart Failure with Reduced Ejection Fraction,4600,6000,7822,15.55,2025,Imminent,"Corlanor (Amgen), Jardiance (Lilly/Boehringer), Farxiga (AstraZeneca)",High
+Cosentyx,Cosentyx,Novartis,Biologic,Immunology,Psoriasis and Psoriatic Arthritis,4800,5000,6141,12.21,2029,No,"Humira (AbbVie), Skyrizi (AbbVie), Taltz (Lilly)",High
+Kisqali,Kisqali,Novartis,Small Molecule,Oncology,HR+ HER2- Breast Cancer,1240,2100,3033,6.03,2033,No,"Ibrance (Pfizer), Verzenio (Lilly)",High
+Kesimpta,Kesimpta,Novartis,Biologic,Neurology,Multiple Sclerosis,1110,2200,3224,6.41,2035,No,"Ocrevus (Roche), Tysabri (Biogen), Gilenya (Novartis)",High
+Jakavi,Jakafi,Novartis,Small Molecule,Oncology,Myelofibrosis and Polycythemia Vera,1700,1713,1936,3.85,2027,No,"Inrebic (BMS), Vonjo (CTI BioPharma)",High
+Pluvicto,Pluvicto,Novartis,Radiopharmaceutical,Oncology,Metastatic Prostate Cancer,271,980,1392,2.77,2037,No,"Lynparza (AstraZeneca), Xtandi (Pfizer/Astellas)",High
+Leqvio,Leqvio,Novartis,Biologic,Cardiovascular,Hypercholesterolemia (LDL-C Reduction),138,356,754,1.50,2035,No,"Repatha (Amgen), Praluent (Sanofi/Regeneron)",High
+Scemblix,Scemblix,Novartis,Small Molecule,Oncology,Chronic Myeloid Leukemia,265,413,689,1.37,2035,No,"Sprycel (BMS), Tasigna (Novartis), Bosulif (Pfizer)",High
+Eliquis,Eliquis,Pfizer,Small Molecule,Cardiovascular,Atrial Fibrillation and DVT/PE Prevention,6480,6969,7366,11.58,2028,Yes,"Xarelto (Bayer/J&J), Pradaxa (Boehringer)",High
+Prevnar,Prevnar 20,Pfizer,Vaccine,Infectious Disease,Pneumococcal Disease Prevention,6300,6400,6411,10.08,2035,No,"Vaxneuvance (Merck), Pneumovax (Merck)",High
+Paxlovid,Paxlovid,Pfizer,Small Molecule,Infectious Disease,COVID-19 Treatment,18933,5600,5716,8.99,2030,No,"Molnupiravir (Merck)",High
+Vyndaqel,Vyndaqel/Vyndamax,Pfizer,Small Molecule,Cardiovascular,Transthyretin Amyloid Cardiomyopathy,2444,3618,5451,8.57,2028,No,"Acoramidis (BridgeBio)",High
+Ibrance,Ibrance,Pfizer,Small Molecule,Oncology,HR+ HER2- Breast Cancer,5119,4855,4367,6.87,2027,Yes,"Kisqali (Novartis), Verzenio (Lilly)",High
+Xtandi,Xtandi,Pfizer,Small Molecule,Oncology,Prostate Cancer,1500,1780,2039,3.21,2027,No,"Nubeqa (Bayer), Erleada (J&J)",High
+Xeljanz,Xeljanz,Pfizer,Small Molecule,Immunology,Rheumatoid Arthritis and Ulcerative Colitis,1900,1500,1168,1.84,2025,Imminent,"Humira (AbbVie), Rinvoq (AbbVie), Olumiant (Lilly)",High
+Inlyta,Inlyta,Pfizer,Small Molecule,Oncology,Renal Cell Carcinoma,1030,1036,990,1.56,2025,Imminent,"Opdivo (BMS), Keytruda (Merck), Cabometyx (Exelixis)",High
+Keytruda,Keytruda,Merck,Biologic,Oncology,Multiple Cancer Types (Melanoma/NSCLC/etc),17186,25011,29500,45.95,2028,Yes,"Opdivo (BMS), Tecentriq (Roche), Imfinzi (AstraZeneca)",High
+Gardasil,Gardasil 9,Merck,Vaccine,Infectious Disease,HPV Prevention and Cervical Cancer,6900,8885,8600,13.40,2028,No,"Cervarix (GSK)",High
+Lynparza,Lynparza,Merck,Small Molecule,Oncology,Ovarian and Breast Cancer with BRCA Mutation,950,1200,1300,2.02,2027,No,"Rubraca (Clovis), Talzenna (Pfizer)",High
+Januvia,Januvia,Merck,Small Molecule,Metabolic,Type 2 Diabetes,2000,1600,1300,2.02,2027,Yes,"Jardiance (Lilly/Boehringer), Ozempic (Novo Nordisk)",High
+Lenvima,Lenvima,Merck,Small Molecule,Oncology,Thyroid and Liver Cancer,850,950,1000,1.56,2027,No,"Nexavar (Bayer), Cabometyx (Exelixis)",High
+Winrevair,Winrevair,Merck,Biologic,Cardiovascular,Pulmonary Arterial Hypertension,0,0,419,0.65,2040,No,"Uptravi (J&J), Opsumit (J&J)",High
+Vaxneuvance,Vaxneuvance,Merck,Vaccine,Infectious Disease,Pneumococcal Disease Prevention,200,600,800,1.25,2035,No,"Prevnar (Pfizer), Pneumovax (Merck)",High
+Welireg,Welireg,Merck,Small Molecule,Oncology,Von Hippel-Lindau Disease Tumors,100,300,509,0.79,2038,No,"None (first-in-class)",High
+Dupixent,Dupixent,Sanofi,Biologic,Immunology,Atopic Dermatitis/Asthma/COPD,8300,10711,14147,31.86,2031,No,"Rinvoq (AbbVie), Cibinqo (Pfizer), Adbry (LEO Pharma)",High
+Lantus,Lantus,Sanofi,Biologic,Metabolic,Type 1 and Type 2 Diabetes,2300,2000,1759,3.96,2025,Imminent,"Basaglar (Lilly), Semglee (Viatris)",High
+Beyfortus,Beyfortus,Sanofi,Biologic,Infectious Disease,RSV Prevention in Infants,0,600,1836,4.13,2040,No,"Arexvy (GSK), Abrysvo (Pfizer)",High
+Praluent,Praluent,Sanofi,Biologic,Cardiovascular,Hypercholesterolemia (PCSK9 Inhibitor),350,450,522,1.18,2030,No,"Repatha (Amgen), Leqvio (Novartis)",High
+Aubagio,Aubagio,Sanofi,Small Molecule,Neurology,Multiple Sclerosis,1700,800,409,0.92,2023,Imminent,"Tecfidera (Biogen), Gilenya (Novartis), Kesimpta (Novartis)",High
+Jevtana,Jevtana,Sanofi,Small Molecule,Oncology,Metastatic Prostate Cancer,500,480,450,1.01,2026,Yes,"Xtandi (Pfizer), Nubeqa (Bayer)",High
+Sarclisa,Sarclisa,Sanofi,Biologic,Oncology,Multiple Myeloma,300,450,620,1.40,2035,No,"Darzalex (J&J), Empliciti (BMS)",High
+Fluzone,Fluzone,Sanofi,Vaccine,Infectious Disease,Influenza Prevention,2800,3000,2900,6.53,2030,No,"Fluarix (GSK), FluMist (AstraZeneca)",High
+Ocrevus,Ocrevus,Roche,Biologic,Neurology,Multiple Sclerosis,6200,6500,7680,11.13,2031,No,"Kesimpta (Novartis), Tysabri (Biogen)",High
+Vabysmo,Vabysmo,Roche,Biologic,Ophthalmology,Wet AMD and Diabetic Macular Edema,740,2600,4400,6.38,2037,No,"Eylea (Regeneron), Lucentis (Roche)",High
+Tecentriq,Tecentriq,Roche,Biologic,Oncology,Multiple Cancer Types (NSCLC/Bladder/etc),3800,3640,4145,6.01,2031,No,"Keytruda (Merck), Opdivo (BMS), Imfinzi (AstraZeneca)",High
+Perjeta,Perjeta,Roche,Biologic,Oncology,HER2+ Breast Cancer,4100,3800,3500,5.07,2027,Yes,"Enhertu (Daiichi/AstraZeneca)",High
+Hemlibra,Hemlibra,Roche,Biologic,Rare Disease,Hemophilia A,3400,3800,4200,6.09,2035,No,"Roctavian (BioMarin)",High
+Phesgo,Phesgo,Roche,Biologic,Oncology,HER2+ Breast Cancer,650,1200,1800,2.61,2035,No,"Kadcyla (Roche), Enhertu (Daiichi/AstraZeneca)",High
+Evrysdi,Evrysdi,Roche,Small Molecule,Rare Disease,Spinal Muscular Atrophy,950,1400,1850,2.68,2035,No,"Spinraza (Biogen), Zolgensma (Novartis)",High
+Actemra,Actemra,Roche,Biologic,Immunology,Rheumatoid Arthritis and COVID-19 CRS,2900,2500,2100,3.04,2025,Imminent,"Kevzara (Sanofi/Regeneron)",High
+Farxiga,Farxiga,AstraZeneca,Small Molecule,Cardiovascular,Type 2 Diabetes/Heart Failure/CKD,4600,6000,7717,14.26,2028,No,"Jardiance (Lilly/Boehringer), Invokana (J&J)",High
+Tagrisso,Tagrisso,AstraZeneca,Small Molecule,Oncology,EGFR-Mutated NSCLC,5300,6000,6580,12.16,2032,No,"Iressa (AstraZeneca), Tarceva (Roche)",High
+Imfinzi,Imfinzi,AstraZeneca,Biologic,Oncology,Multiple Cancer Types (NSCLC/Bladder/Liver),3200,4000,4900,9.06,2030,No,"Keytruda (Merck), Opdivo (BMS), Tecentriq (Roche)",High
+Enhertu,Enhertu,AstraZeneca,Biologic,Oncology,HER2+ Breast and Gastric Cancer,1700,2800,3754,6.94,2035,No,"Kadcyla (Roche), Herceptin (Roche)",High
+Symbicort,Symbicort,AstraZeneca,Small Molecule,Respiratory,Asthma and COPD,2900,2800,2879,5.32,2025,Imminent,"Advair (GSK), Dulera (Merck)",High
+Lynparza,Lynparza_AZ,AstraZeneca,Small Molecule,Oncology,BRCA-Mutated Breast and Ovarian Cancer,2500,2600,2650,4.90,2027,No,"Rubraca (Clovis), Talzenna (Pfizer)",High
+Calquence,Calquence,AstraZeneca,Small Molecule,Oncology,Chronic Lymphocytic Leukemia,1900,2300,2600,4.81,2034,No,"Imbruvica (AbbVie/J&J), Brukinsa (BeiGene)",High
+Breztri,Breztri,AstraZeneca,Small Molecule,Respiratory,COPD,600,900,1400,2.59,2035,No,"Trelegy (GSK)",High
+Shingrix,Shingrix,GSK,Vaccine,Infectious Disease,Shingles Prevention,3100,3500,4300,10.67,2035,No,"Zostavax (Merck)",High
+Arexvy,Arexvy,GSK,Vaccine,Infectious Disease,RSV Prevention in Elderly,0,1600,2400,5.96,2040,No,"Abrysvo (Pfizer), Beyfortus (Sanofi)",High
+Dovato,Dovato,GSK,Small Molecule,Infectious Disease,HIV Treatment,1400,1900,2500,6.20,2030,No,"Biktarvy (Gilead), Triumeq (GSK)",High
+Nucala,Nucala,GSK,Biologic,Respiratory,Severe Eosinophilic Asthma,1600,1900,2200,5.46,2029,No,"Fasenra (AstraZeneca), Dupixent (Sanofi)",High
+Trelegy,Trelegy,GSK,Small Molecule,Respiratory,COPD and Asthma,2100,2600,3100,7.69,2030,No,"Symbicort (AstraZeneca), Advair (GSK)",High
+Benlysta,Benlysta,GSK,Biologic,Immunology,Systemic Lupus Erythematosus,1000,1200,1400,3.47,2030,No,"Saphnelo (AstraZeneca)",High
+Cabenuva,Cabenuva,GSK,Biologic,Infectious Disease,HIV Treatment Long-Acting,400,800,1200,2.98,2035,No,"Lenacapavir (Gilead)",High
+Zejula,Zejula,GSK,Small Molecule,Oncology,Ovarian Cancer,750,650,500,1.24,2027,Yes,"Lynparza (Merck/AstraZeneca), Rubraca (Clovis)",High

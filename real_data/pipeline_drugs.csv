@@ -1,0 +1,71 @@
+drug_name,company,phase,therapy_area,indication,target_approval_year,probability_of_success,peak_sales_estimate_usd_b
+Pluvicto,Novartis,Phase 3,Oncology,Metastatic hormone-sensitive prostate cancer,2025,0.75,5.0
+Scemblix,Novartis,Phase 3,Oncology,Ph+ CML-CP first-line,2024,0.85,3.0
+Ianalumab,Novartis,Phase 3,Immunology,Sjogrens disease,2026,0.70,2.5
+Fabhalta,Novartis,Phase 3,Immunology,IgA nephropathy,2025,0.80,2.0
+Pelacarsen,Novartis,Phase 3,Cardiovascular,CV events in elevated Lp(a),2026,0.65,4.0
+Leqvio,Novartis,Phase 3,Cardiovascular,LDL-C lowering monotherapy,2025,0.80,3.5
+KLU156,Novartis,Phase 3,Infectious Disease,Uncomplicated malaria,2026,0.70,0.5
+Lutathera,Novartis,Phase 3,Oncology,Gastroenteropancreatic neuroendocrine tumors,2028,0.65,1.5
+GW3965,Novartis,Phase 2,Cardiovascular,Atherosclerosis,2027,0.45,1.2
+LNP023,Novartis,Phase 2,Immunology,C3 glomerulopathy,2026,0.50,1.8
+Mevrometostat,Pfizer,Phase 3,Oncology,mCRPC with XTANDI,2025,0.60,2.0
+Disitamab vedotin,Pfizer,Phase 3,Oncology,Genitourinary cancer HER2+,2025,0.70,1.5
+Enfortumab vedotin,Pfizer,Phase 3,Oncology,Genitourinary cancer,2024,0.85,3.0
+Sasanlimab,Pfizer,Phase 3,Oncology,Genitourinary cancer,2025,0.65,2.0
+Talazoparib,Pfizer,Phase 3,Oncology,Genitourinary cancer PARP,2025,0.70,1.8
+Brentuximab vedotin,Pfizer,Phase 3,Oncology,Lymphoma,2024,0.80,2.5
+Elranatamab,Pfizer,Phase 3,Oncology,Multiple myeloma BCMA,2025,0.75,3.0
+Sigvotatug vedotin,Pfizer,Phase 3,Oncology,Solid tumors,2026,0.55,1.5
+PF-07817883,Pfizer,Phase 2,Oncology,Solid tumors CDK4,2027,0.50,2.0
+Marstacimab,Pfizer,Phase 3,Hematology,Hemophilia A and B,2025,0.70,1.5
+Bomedemstat,Merck,Phase 3,Oncology,Essential thrombocythemia,2025,0.65,1.0
+Nemtabrutinib,Merck,Phase 3,Oncology,CLL/SLL BTK inhibitor,2025,0.70,2.5
+MK-2870,Merck,Phase 3,Oncology,NSCLC TROP2 ADC,2026,0.60,3.0
+MK-5684,Merck,Phase 3,Oncology,mCRPC CYP11A1,2026,0.55,2.0
+MK-1308,Merck,Phase 2,Oncology,NSCLC LAG-3,2027,0.45,1.5
+MK-7684A,Merck,Phase 2,Oncology,Solid tumors TIGIT,2027,0.40,2.0
+V171,Merck,Phase 3,Vaccines,Pneumococcal vaccine,2025,0.80,3.0
+MK-1654,Merck,Phase 3,Infectious Disease,RSV prevention,2025,0.75,2.0
+MK-0616,Merck,Phase 2,Cardiovascular,PCSK9 oral,2026,0.55,3.0
+Letermovir,Merck,Phase 3,Infectious Disease,CMV prevention,2024,0.85,1.5
+Calquence,AstraZeneca,Phase 3,Oncology,CLL first-line fixed duration,2025,0.80,3.0
+Voydeya,AstraZeneca,Phase 3,Rare Disease,PNH with ULTOMIRIS,2025,0.75,1.5
+Koselugo,AstraZeneca,Phase 3,Rare Disease,NF1-PN adults,2025,0.75,1.0
+Fasenra,AstraZeneca,Phase 3,Respiratory,EGPA,2024,0.80,2.0
+Imfinzi,AstraZeneca,Phase 3,Oncology,Biliary tract cancer,2025,0.70,2.5
+Datopotamab deruxtecan,AstraZeneca,Phase 3,Oncology,NSCLC TROP2 ADC,2025,0.65,4.0
+Camizestrant,AstraZeneca,Phase 3,Oncology,ER+ breast cancer,2026,0.60,2.5
+Volrustomig,AstraZeneca,Phase 3,Oncology,NSCLC PD-1/CTLA-4,2026,0.55,2.0
+AZD5305,AstraZeneca,Phase 2,Oncology,Solid tumors PARP1,2027,0.50,1.5
+Brazikumab,AstraZeneca,Phase 3,Immunology,Crohns disease IL-23,2026,0.60,2.0
+Inavolisib,Roche,Phase 3,Oncology,HR+ breast cancer PI3K,2024,0.80,2.5
+CT-388,Roche,Phase 3,Metabolic,Obesity GLP-1/GIP,2026,0.55,5.0
+Columvi,Roche,Phase 3,Oncology,Hematologic malignancies,2025,0.75,2.0
+Tiragolumab,Roche,Phase 3,Oncology,NSCLC TIGIT,2025,0.50,3.0
+Cevostamab,Roche,Phase 3,Oncology,Multiple myeloma,2025,0.65,2.0
+Giredestrant,Roche,Phase 3,Oncology,ER+ breast cancer,2025,0.60,2.5
+Divarasib,Roche,Phase 3,Oncology,Solid tumors KRAS,2026,0.55,2.0
+Forimtamig,Roche,Phase 3,Oncology,Multiple myeloma,2026,0.60,1.5
+NXT007,Roche,Phase 3,Hematology,Hemophilia FIXa/FX,2027,0.50,2.0
+Vamikibart,Roche,Phase 3,Ophthalmology,Uveitic macular edema,2026,0.60,1.0
+Arexvy,GSK,Phase 3,Vaccines,RSV adults expansion,2025,0.85,4.0
+Blenrep,GSK,Phase 3,Oncology,Multiple myeloma BCMA,2025,0.70,2.0
+Gepotidacin,GSK,Phase 3,Infectious Disease,Uncomplicated UTI,2024,0.80,1.5
+Camlipixant,GSK,Phase 3,Respiratory,Refractory chronic cough,2025,0.65,1.0
+Depemokimab,GSK,Phase 3,Respiratory,Severe asthma IL-5,2025,0.75,2.0
+Jemperli,GSK,Phase 3,Oncology,dMMR colon cancer,2025,0.70,2.5
+Latozinemab,GSK,Phase 3,Neurology,Frontotemporal dementia,2027,0.45,1.5
+Tebipenem pivoxil,GSK,Phase 3,Infectious Disease,Complicated UTI,2025,0.70,1.0
+Zejula,GSK,Phase 3,Oncology,Glioblastoma PARP,2025,0.55,1.5
+Bepirovirsen,GSK,Phase 3,Infectious Disease,Chronic HBV,2026,0.50,2.0
+Amlitelimab,Sanofi,Phase 3,Immunology,Atopic dermatitis OX40L,2025,0.75,3.0
+Frexalimab,Sanofi,Phase 3,Neurology,Multiple sclerosis CD40L,2026,0.65,2.5
+Itepekimab,Sanofi,Phase 3,Respiratory,COPD IL-33,2026,0.55,2.0
+Tolebrutinib,Sanofi,Phase 3,Neurology,Secondary progressive MS,2025,0.60,2.0
+Plozarsiran,Sanofi,Phase 3,Cardiovascular,Hypertriglyceridemia,2025,0.70,1.5
+Rilzabrutinib,Sanofi,Phase 3,Immunology,Immune thrombocytopenia,2025,0.65,1.0
+SAR442168,Sanofi,Phase 2,Immunology,Lupus BTK,2027,0.50,1.5
+SAR441344,Sanofi,Phase 2,Oncology,Solid tumors ADC,2027,0.45,1.5
+Fitusiran,Sanofi,Phase 3,Hematology,Hemophilia A and B,2025,0.75,2.0
+Efanesoctocog alfa,Sanofi,Phase 3,Hematology,Hemophilia A,2024,0.85,2.5

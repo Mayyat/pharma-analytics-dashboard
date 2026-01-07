@@ -1,0 +1,10 @@
+therapy_area,num_drugs,num_companies,major_companies,market_saturation,competition_definition,data_basis,competition_intensity_score
+Cardiovascular,15,9,"Novartis, Pfizer, Merck, Sanofi, AstraZeneca, Lilly, Boehringer, Amgen, Bayer",High,Approved drugs for same primary indication,FDA+EMA,0.775
+Immunology,18,8,"AbbVie, Novartis, Roche, Sanofi, Lilly, Johnson & Johnson, Amgen, UCB, Pfizer",High,Approved drugs for same primary indication,FDA+EMA,0.800
+Oncology,35,14,"Novartis, Pfizer, Roche, Merck, BMS, AstraZeneca, Lilly, Johnson & Johnson, Gilead, GSK, AbbVie, Sanofi, Amgen, Daiichi",Very High,Approved drugs for same primary indication,FDA+EMA,0.985
+Neurology,15,8,"Novartis, Roche, Biogen, Sanofi, Bristol-Myers Squibb, Johnson & Johnson, AbbVie, Teva",Medium,Approved drugs for same primary indication,FDA+EMA,0.650
+Infectious Disease,25,12,"Pfizer, Merck, GSK, Sanofi, Gilead, Moderna, Johnson & Johnson, AstraZeneca, Novavax, BioNTech, ViiV, Shionogi",High,Approved drugs/vaccines for same indication,FDA+EMA,0.825
+Metabolic,25,10,"Novo Nordisk, Lilly, Merck, Sanofi, AstraZeneca, Boehringer, Johnson & Johnson, Pfizer, Amgen, GSK",Very High,Approved drugs for same primary indication,FDA+EMA,0.950
+Respiratory,20,8,"GSK, AstraZeneca, Sanofi, Boehringer, Teva, Novartis, Chiesi, Orion",High,Approved drugs for same primary indication,FDA+EMA,0.780
+Rare Disease,30,10,"Roche, Novartis, Sanofi, BioMarin, Alexion, Vertex, Biogen, Ultragenyx, Takeda, CSL",Medium,Approved drugs for same primary indication,FDA+EMA,0.550
+Ophthalmology,12,6,"Roche, Regeneron, Novartis, AbbVie, Bayer, Johnson & Johnson",High,Approved drugs for same primary indication,FDA+EMA,0.700

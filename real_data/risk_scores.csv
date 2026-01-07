@@ -1,0 +1,8 @@
+company,revenue_concentration_ratio,competition_intensity_avg,patent_risk_score,composite_risk_score
+Novartis,0.340,0.788,0.350,0.477
+Pfizer,0.415,0.720,0.520,0.545
+Merck,0.560,0.850,0.680,0.680
+Sanofi,0.380,0.700,0.250,0.420
+Roche,0.280,0.750,0.200,0.360
+AstraZeneca,0.340,0.800,0.350,0.450
+GSK,0.300,0.720,0.280,0.410

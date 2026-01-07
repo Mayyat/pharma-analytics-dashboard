@@ -1,0 +1,10 @@
+therapy_area,disease_type,disease_severity,global_patient_pop_millions,population_basis,treatment_type,total_revenue_usd_b,revenue_per_million_patients
+Cardiovascular,Chronic,High,500,Global prevalence estimate,Lifesaving,32.285,64.57
+Immunology,Chronic,Medium,125,Global prevalence estimate,Symptom Control,25.988,207.90
+Oncology,Cancer,Critical,200,Global prevalence estimate,Lifesaving,98.578,492.89
+Neurology,Chronic,High,50,Global prevalence estimate,Symptom Control,15.163,303.26
+Infectious Disease,Acute/Outbreak,Critical,1000,Global disease burden estimate,Treatment/Prevention,42.363,42.36
+Metabolic,Chronic,Medium,500,Global prevalence estimate,Chronic Treatment,3.059,6.12
+Respiratory,Chronic,Medium,350,Global prevalence estimate,Symptom Control,12.579,35.94
+Rare Disease,Rare,Critical,5,Rare disease registry estimate,Lifesaving,12.100,2420.00
+Ophthalmology,Chronic,Medium,200,Global prevalence estimate,Symptom Control,4.400,22.00
