@@ -5,4 +5,5 @@ requests
 xlsxwriter
 reportlab
 openpyxl
+matplotlib
 
