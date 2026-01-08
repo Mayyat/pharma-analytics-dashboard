@@ -152,6 +152,13 @@ def require_auth():
                     st.error("Please enter both username and password")
         
         st.markdown("---")
+        
+        if st.button("👀 Continue as Guest", use_container_width=True):
+            st.session_state.authenticated = True
+            st.session_state.username = "Guest"
+            st.session_state.user_role = "guest"
+            st.rerun()
+
         st.caption("Default users: admin or analyst")
     
     return False
