@@ -25,7 +25,7 @@ A strategic, high-precision competitive intelligence platform designed for pharm
 
 ### 🔒 Enterprise-Grade Foundation
 - **Authentication**: Secure login system with role-based access control (Admin/User).
-- **Database**: SQLite backed metadata storage for users and pipeline assets.
+- **Database**: Cloud-hosted **Supabase (PostgreSQL)** for real-time data persistence.
 - **Real-Data Integration**: Ingestion engine for CSV/Excel data from the `real_data/` repository.
 
 ---
@@ -35,6 +35,7 @@ A strategic, high-precision competitive intelligence platform designed for pharm
 ### Prerequisites
 - Python 3.8+
 - pip
+- Supabase Account (Free Tier)
 
 ### Quick Start
 
@@ -49,12 +50,20 @@ A strategic, high-precision competitive intelligence platform designed for pharm
     pip install -r requirements.txt
     ```
 
-3.  **Run the Application**
+3.  **Setup Secrets**
+    Create `.streamlit/secrets.toml` with your Supabase credentials:
+    ```toml
+    [supabase]
+    ACC_URL = "your_project_url"
+    ACC_KEY = "your_anon_key"
+    ```
+
+4.  **Run the Application**
     ```bash
     streamlit run app.py
     ```
 
-4.  **Access the Dashboard**
+5.  **Access the Dashboard**
     Open your browser to `http://localhost:8501`.
 
 ---
@@ -79,7 +88,10 @@ A strategic, high-precision competitive intelligence platform designed for pharm
 │   ├── real_data_loader.py # Data Ingestion Logic
 │   └── ...
 ├── real_data/              # Source Data (CSVs)
-└── database/               # SQLite DB (users.db, assets.db)
+└── database/
+    ├── supabase_schema.sql # SQL Init Script
+    ├── seed_supabase.py    # Data Uploader Script
+    └── db_manager.py       # Supabase REST Connector
 ```
 
 ---

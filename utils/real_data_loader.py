@@ -84,6 +84,7 @@ def load_patient_impact():
     return pd.DataFrame()
 
 
+
 def load_risk_scores():
     """Load risk scores data.
     
@@ -92,6 +93,19 @@ def load_risk_scores():
     - patent_risk_score, composite_risk_score
     """
     path = get_real_data_path() / "risk_scores.csv"
+    if path.exists():
+        return pd.read_csv(path)
+    return pd.DataFrame()
+
+
+def load_pipeline_drugs():
+    """Load pipeline drugs data.
+    
+    Returns DataFrame with columns:
+    - drug_name, company, phase, therapy_area, indication
+    - target_approval_year, probability_of_success, peak_sales_estimate_usd_b
+    """
+    path = get_real_data_path() / "pipeline_drugs.csv"
     if path.exists():
         return pd.read_csv(path)
     return pd.DataFrame()
@@ -110,6 +124,7 @@ def load_all_real_data():
         'competition_landscape': load_competition_landscape(),
         'patient_impact': load_patient_impact(),
         'risk_scores': load_risk_scores(),
+        'pipeline_drugs': load_pipeline_drugs(),
     }
 
 

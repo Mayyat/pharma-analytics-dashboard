@@ -110,10 +110,14 @@ def require_auth():
         True if authenticated, shows login form and returns False otherwise
     """
     init_auth()
-    create_default_users()
     
     if is_authenticated():
         return True
+        
+    # Only verify default users once per session
+    if 'defaults_checked' not in st.session_state:
+        create_default_users()
+        st.session_state.defaults_checked = True
     
     # Show login form
     st.markdown("""

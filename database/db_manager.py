@@ -21,12 +21,13 @@ class DatabaseManager:
         try:
             self.base_url = st.secrets["supabase"]["ACC_URL"].rstrip("/")
             self.key = st.secrets["supabase"]["ACC_KEY"]
-            self.headers = {
+            self.session = requests.Session()
+            self.session.headers.update({
                 "apikey": self.key,
                 "Authorization": f"Bearer {self.key}",
                 "Content-Type": "application/json",
-                "Prefer": "return=representation" # Return data after insert
-            }
+                "Prefer": "return=representation" 
+            })
             self.is_connected = True
         except Exception as e:
             st.error(f"Failed to configure Supabase: {e}")
@@ -50,9 +51,8 @@ class DatabaseManager:
                 "role": role,
                 "last_login": None
             }
-            resp = requests.post(
+            resp = self.session.post(
                 self._get_url("users"), 
-                headers=self.headers, 
                 json=data
             )
             return resp.status_code in (200, 201)
@@ -65,7 +65,7 @@ class DatabaseManager:
         try:
             # ?username=eq.value
             url = f"{self._get_url('users')}?username=eq.{username}&select=*"
-            resp = requests.get(url, headers=self.headers)
+            resp = self.session.get(url)
             data = resp.json()
             if data and len(data) > 0:
                 return data[0]
@@ -79,7 +79,7 @@ class DatabaseManager:
         try:
             now = datetime.datetime.now().isoformat()
             url = f"{self._get_url('users')}?username=eq.{username}"
-            requests.patch(url, headers=self.headers, json={"last_login": now})
+            self.session.patch(url, json={"last_login": now})
         except Exception:
             pass
     
@@ -88,7 +88,7 @@ class DatabaseManager:
         if not self.is_connected: return []
         try:
             url = f"{self._get_url('users')}?select=id,username,role,created_at,last_login"
-            resp = requests.get(url, headers=self.headers)
+            resp = self.session.get(url)
             return resp.json()
         except Exception:
             return []
@@ -123,12 +123,11 @@ class DatabaseManager:
             # We assume Unique constraints exist (defined in SQL).
             # Header "Prefer: resolution=merge-duplicates" performs upsert.
             
-            upsert_headers = self.headers.copy()
-            upsert_headers["Prefer"] = "resolution=merge-duplicates"
+            upsert_headers = {"Prefer": "resolution=merge-duplicates"}
 
             for i in range(0, len(cleaned_records), chunk_size):
                 chunk = cleaned_records[i:i + chunk_size]
-                resp = requests.post(
+                resp = self.session.post(
                     self._get_url(table_name),
                     headers=upsert_headers,
                     json=chunk
@@ -154,13 +153,8 @@ class DatabaseManager:
             # For this app, let's assume < 10000 rows.
             url = f"{self._get_url(table_name)}?select=*"
             # We can use headers for Range
-            # Range: 0-9999
             
-            headers = self.headers.copy()
-            # headers["Range-Unit"] = "items"
-            # headers["Range"] = "0-9999" # Not always supported by simple requests without configuring exact headers
-            
-            resp = requests.get(url, headers=headers)
+            resp = self.session.get(url)
             data = resp.json()
             return pd.DataFrame(data)
         except Exception as e:
@@ -173,9 +167,8 @@ class DatabaseManager:
         try:
             # Head request with Prefer: count=exact
             url = f"{self._get_url(table_name)}"
-            headers = self.headers.copy()
-            headers["Prefer"] = "count=exact"
-            resp = requests.head(url, headers=headers)
+            headers = {"Prefer": "count=exact"}
+            resp = self.session.head(url, headers=headers)
             
             # Content-Range: 0-5/6  -> total is 6
             # Or Access-Control-Expose-Headers: Content-Range

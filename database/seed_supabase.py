@@ -26,7 +26,8 @@ def seed_data():
         'patent_risk': 'patent_risk',
         'competition_landscape': 'competition_landscape',
         'patient_impact': 'patient_impact',
-        'risk_scores': 'risk_scores'
+        'risk_scores': 'risk_scores',
+        'pipeline_drugs': 'pipeline_drugs'
     }
     
     for data_key, table_name in mapping.items():
@@ -39,7 +40,7 @@ def seed_data():
             print(f"  -> Skipping '{table_name}' (No data)")
             
     print("\n-------------------------------------------")
-    print("✅ Seed Complete!")
+    print("[OK] Seed Complete!")
     print("If you saw success messages, your cloud database is populated.")
 
 if __name__ == "__main__":
